@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bb53f8e74f88f4ec",
+        "id": "20fd2a8c91151f3c",
         "type": "tabs",
         "children": [
           {
-            "id": "346a953cbdf21db5",
+            "id": "2e944f54d85df632",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -181,8 +181,9 @@
       "bases:建立新的 base": false
     }
   },
-  "active": "a1dd9e2958fda800",
+  "active": "2e944f54d85df632",
   "lastOpenFiles": [
+    "project-init/templates/subproject-AGENTS.template.md",
     "_to_delete/staging-tarball/project.tar.gz",
     "_to_delete/staging-tarball"
   ]
